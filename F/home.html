@@ -1,0 +1,85 @@
+<!doctype html>
+<head>
+    <title>pastry shop</title>
+    <style>
+        body{background-color:#e6d3b1;
+        text-align: justify;padding: 70px;background-image: url( Pastry.jpg);
+        background-size: cover;background-blend-mode: multiply;
+        
+        
+    }
+    #sidebar {position:fixed;
+    top:0;
+    position: fixed;
+left:-100%;
+width: 80px;
+height: 100px;
+background: black;
+transition: 0.3s ease;
+z-index: 1000;}
+.menu-btn{
+    font-size: 30px;
+    padding: 15px;
+    cursor:pointer;
+    color:rgb(52, 26, 26);
+}
+.close-btn{
+    font-size: 35px;
+    position: absolute;
+    right:20px;
+    top: 40px;
+    right: 20px;
+    cursor: pointer;
+    z-index: 1100;
+    color:aliceblue
+}
+#sidebar a  {
+    display: block;
+    color: white;
+    text-decoration: none;
+    font-size: 22px;
+    margin: 20px;
+    background: black;
+}
+    </style>
+</head>
+<body>
+    <h1>promise' pastries</h1>
+     <span class="menu-btn"
+        onclick="openMenu()">&#9776</span>
+        
+
+        <div id="sidebar">
+             <span class="close-btn"
+            onclick="closeMenu()">&#215</span>
+            <a href="home.html">home</a>
+            <a href="">about</a>
+            <a href="#">snacks</a>
+            <a href="contact.html">Contact</a>
+            </div>
+
+
+    <p>at promise' pastries, founded in 2024, 
+        our mission is to create delightful, high quality treats that makes every moment special</p>
+        <br>
+        <p>Our recipes are carefully crafted with fresh, local ingredients and a touch of creativity.
+            whether you're looking for a decadent chocolate cake,buttery croissants, or unique seasonal pastries.<br>
+            We make everything with love and attention to detail.<br>
+            Our team of passionate bakers works tirelessly to bring joy and sweetness into your day.
+            Because at promise' pastries, happiness is best served warm.
+        </p>
+            <script>function openMenu() 
+{document.getElementById("sidebar").style.left="0";
+}
+function closeMenu() {
+    document.getElementById("sidebar").style.left="-100%";
+}</script>
+
+
+        
+</body>
+</html>
+
+       
+    
+    
